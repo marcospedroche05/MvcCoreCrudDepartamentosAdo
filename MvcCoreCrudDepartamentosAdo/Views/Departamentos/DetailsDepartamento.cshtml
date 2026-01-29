@@ -1,0 +1,15 @@
+﻿@model Departamento
+
+<h1>Detalles</h1>
+<br />
+<a asp-controller="Departamentos" asp-action="Index">Volver a departamentos</a>
+<br />
+
+@if(Model != null)
+{
+    <ul class="list-group">
+        <li class="list-group-item">DEPT_NO: @Model.DeptNo</li>
+        <li class="list-group-item">Nombre: @Model.Nombre</li>
+        <li class="list-group-item">Localidad: @Model.Localidad</li>
+    </ul>
+}
